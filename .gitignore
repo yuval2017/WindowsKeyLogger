@@ -1,0 +1,60 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+*.user
+*.suo
+*.userosscache
+*.userprefs
+
+# Build output
+*.exe
+*.dll
+*.pdb
+*.cache
+*.ilk
+*.log
+*.vspscc
+*.vssscc
+*.dbmdl
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+*.psmdcp
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Azure
+PublishProfiles/
+*.azurePubxml
+
+# Others
+[Tt]est[Rr]esult*/
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Rider / JetBrains IDEs (if you sometimes use them)
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Windows specific
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Backup files
+*.bak
+*.orig
+*.tmp
